@@ -1,20 +1,20 @@
 {
- "updated": "2026-10-26T11:28:43.285Z",
+ "updated": "2026-11-02T13:50:07.182Z",
  "universes": {
   "SP500": {
    "count": 502,
    "eligible": 363,
-   "updated": "2026-10-26T11:28:43.285Z"
+   "updated": "2026-11-02T13:50:07.182Z"
   },
   "NASDAQ": {
-   "count": 3686,
-   "eligible": 761,
-   "updated": "2026-10-26T11:28:43.285Z"
+   "count": 3697,
+   "eligible": 762,
+   "updated": "2026-11-02T13:50:07.182Z"
   },
   "NYSE": {
-   "count": 2312,
-   "eligible": 919,
-   "updated": "2026-10-26T11:28:43.285Z"
+   "count": 2304,
+   "eligible": 916,
+   "updated": "2026-11-02T13:50:07.182Z"
   }
  }
 }
